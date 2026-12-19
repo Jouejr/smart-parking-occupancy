@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+output/
+synthetic/
+real/
+my_clips/
+*.mp4
+*.avi
+*.jpg
+*.jpeg
+*.png
+.DS_Store
+.env
